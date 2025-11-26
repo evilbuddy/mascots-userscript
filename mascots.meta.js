@@ -9,4 +9,6 @@
 // @grant       GM_addStyle
 // @grant       GM_addElement
 // @description OneeChat-like mascots for every website
+// @downloadURL https://raw.githubusercontent.com/evilbuddy/mascots-userscript/refs/heads/main/mascots.user.js
+// @updateURL   https://raw.githubusercontent.com/evilbuddy/mascots-userscript/refs/heads/main/mascots.meta.js
 // ==/UserScript==
